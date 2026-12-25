@@ -1,8 +1,8 @@
 {
   "name": "investion",
   "displayName": "Investion",
-  "version": "1.0.0",
-  "description": "Read your Investion accounts, bots, trades and charts in Claude, and let it propose bots or act within the permissions you give.",
+  "version": "1.1.0",
+  "description": "Read your Investion accounts, bots, trades and charts in Claude, and let it propose bots that you decide on. It does not trade.",
   "author": { "name": "Investion", "email": "info@investion.fund", "url": "https://investion.fund" },
   "homepage": "https://investion.fund/help/ai",
   "repository": "https://github.com/NevzatTech/investion-claude-plugin",

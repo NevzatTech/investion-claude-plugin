@@ -1,6 +1,6 @@
 # Investion plugin for Claude
 
-Read your Investion accounts, bots, trades and charts in Claude, and let it propose bots or act within the permissions you give. A new connection only reads.
+Read your Investion accounts, bots, trades and charts in Claude, and let it propose bots that you decide on. A new connection only reads. The plugin does not trade.
 
 ## Install
 
@@ -20,6 +20,6 @@ claude plugin install investion@investion
 
 Then run `/mcp`, choose the Investion server and sign in.
 
-What it does, what it may do and the risks: [plugin README](plugins/investion/README.md).
+What it does and what it may do: [plugin README](plugins/investion/README.md).
 
 The files are under the MIT license. The Investion name and logo are not part of that license.

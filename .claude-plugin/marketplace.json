@@ -6,7 +6,7 @@
     {
       "name": "investion",
       "source": "./plugins/investion",
-      "description": "Read your Investion accounts, bots, trades and charts in Claude, and let it propose bots or act within the permissions you give."
+      "description": "Read your Investion accounts, bots, trades and charts in Claude, and let it propose bots that you decide on. It does not trade."
     }
   ]
 }
