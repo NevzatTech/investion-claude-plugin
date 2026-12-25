@@ -1,0 +1,12 @@
+{
+  "name": "investion",
+  "owner": { "name": "Investion", "email": "info@investion.fund" },
+  "description": "The Investion plugin for Claude.",
+  "plugins": [
+    {
+      "name": "investion",
+      "source": "./plugins/investion",
+      "description": "Read your Investion accounts, bots, trades and charts in Claude, and let it propose bots or act within the permissions you give."
+    }
+  ]
+}

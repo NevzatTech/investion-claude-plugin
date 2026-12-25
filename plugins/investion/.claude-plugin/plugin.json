@@ -1,0 +1,16 @@
+{
+  "name": "investion",
+  "displayName": "Investion",
+  "version": "1.0.0",
+  "description": "Read your Investion accounts, bots, trades and charts in Claude, and let it propose bots or act within the permissions you give.",
+  "author": { "name": "Investion", "email": "info@investion.fund", "url": "https://investion.fund" },
+  "homepage": "https://investion.fund/help/ai",
+  "repository": "https://github.com/NevzatTech/investion-claude-plugin",
+  "license": "MIT",
+  "keywords": ["investion", "trading", "forex", "crypto", "ctrader"],
+  "icon": "./logo.jpg",
+  "documentationUrl": "https://investion.fund/help/ai",
+  "supportUrl": "https://investion.fund/contact",
+  "privacyPolicyUrl": "https://investion.fund/legal/privacy",
+  "termsOfServiceUrl": "https://investion.fund/legal/license"
+}

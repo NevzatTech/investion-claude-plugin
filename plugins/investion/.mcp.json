@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "investion": { "type": "http", "url": "https://mcp.investion.fund/mcp" }
+  }
+}
